@@ -16,3 +16,6 @@ Logiciel de gestion maraîchère.
 ## Développement
 * Développé en C++ avec Qt6
 * Base de données SQLite
+
+## Téléchargement
+Programme d'installation : https://greli.net/telechargements.html
