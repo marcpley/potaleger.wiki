@@ -8,6 +8,9 @@ Logiciel de gestion maraîchère.
 * Plan de rotation des cultures.
 * Planification des cultures de l'année suivante.
 
+![image](https://github.com/user-attachments/assets/2b56200a-1347-4b56-a15f-f449f6c3b308)
+
+
 ## Données prises en charge
 * Familles, espèces et variétés de plante.
 * Assolement.
