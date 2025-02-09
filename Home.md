@@ -1,7 +1,7 @@
 # Potaléger
 Logiciel de gestion maraîchère.
 
-![image](https://github.com/user-attachments/assets/fd065ca4-e670-4859-b032-0db8c9a4bc33)
+![image](https://github.com/user-attachments/assets/cfe09365-6b44-43d7-9598-d4a317d61168)
 
 ## Fonctionnalités
 * Suivi des cultures: semences, semis, plantations, récoltes, fermetures de planches.
