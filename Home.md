@@ -40,4 +40,4 @@ Versions Linux (Debian, Ubuntu, Mint), Windows et Mac : https://greli.net/telech
 * Code source en anglais pour la partie "informatique" (fenêtres, menus, onglets, boutons...) et en français pour la partie "métier" (base de données et logique de gestion de culture).
 
 ## Qui fait ça?
-Potaléger est financé et développé par la [Ferme Légère](https://fermelegere.greli.net).
+Potaléger est développé par la [Ferme Légère](https://fermelegere.greli.net).
